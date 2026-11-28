@@ -1,23 +1,77 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Mi primer proyecto</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julieth | Portafolio</title>
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+  body { background:#0a0a0a; color:white; text-align:center; }
+  .hero { padding:60px 20px; background: linear-gradient(180deg, #2a0a3a, #0a0a0a); }
+  .hero img { width:160px; height:160px; border-radius:50%; border:4px solid #a855f7; object-fit:cover; }
+  h1 { font-size:42px; margin:20px 0 10px; color:#c084fc; }
+  .sub { font-size:18px; color:#ddd; margin-bottom:25px; }
+  .btn { display:inline-block; background:#a855f7; color:white; padding:14px 28px; border-radius:30px; text-decoration:none; font-weight:bold; margin:5px; }
+  .btn2 { display:inline-block; background:transparent; color:#c084fc; border:2px solid #a855f7; padding:12px 26px; border-radius:30px; text-decoration:none; font-weight:bold; margin:5px; }
+  .seccion { padding:50px 20px; max-width:800px; margin:auto; }
+  h2 { color:#a855f7; margin-bottom:20px; font-size:28px; }
+  .card { background:#1a1a1a; border:1px solid #a855f7; border-radius:15px; padding:25px; margin:15px 0; }
+  .skills span { background:#2a0a3a; border:1px solid #a855f7; padding:8px 15px; border-radius:20px; display:inline-block; margin:5px; }
+  footer { padding:30px; color:#aaa; }
+  footer a { color:#c084fc; text-decoration:none; font-weight:bold; }
+</style>
 </head>
 <body>
-    <h1 id="saludo">¡Hola Mundo!</h1>
-    <button onclick="saludar()">Presióname</button>
+
+  <div class="hero">
+    <img src="https://i.pravatar.cc/300?img=47" alt="Julieth">
+    <h1>Julieth</h1>
+    <p class="sub">Desarrolladora en formación 💜<br>Creo páginas web desde cero</p>
+    <a class="btn" href="#proyectos">Ver mis proyectos</a>
+    <a class="btn2" href="https://instagram.com/juliethmquesada" target="_blank">Instagram</a>
+  </div>
+
+  <div class="seccion">
+    <h2>Sobre mí</h2>
+    <p>Hola, soy Julieth. Estoy aprendiendo a programar y ya creé mi primera página web publicada en internet. Este es mi portafolio.</p>
+  </div>
+
+  <div class="seccion">
+    <h2>Lo que ya sé hacer</h2>
+    <div class="skills">
+      <span>HTML</span>
+      <span>CSS</span>
+      <span>JavaScript</span>
+      <span>Git</span>
+      <span>GitHub Pages</span>
+      <span>VS Code</span>
+    </div>
+  </div>
+
+  <div class="seccion" id="proyectos">
+    <h2>Mis proyectos</h2>
+    <div class="card">
+      <h3>🎮 Contador de Clics</h3>
+      <p>Mi primer proyecto interactivo. Cada clic cuenta un número con JavaScript.</p>
+      <br>
+      <p style="color:#c084fc" id="saludo">¡Hola Mundo!</p>
+      <br>
+      <button onclick="saludar()" style="background:#a855f7;color:white;border:none;padding:12px 25px;border-radius:20px;font-weight:bold;cursor:pointer;">Presióname</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>Hecho por Julieth 💜</p>
+    <p>Sígueme en <a href="https://instagram.com/juliethmquesada" target="_blank">@juliethmquesada</a></p>
+  </footer>
 
 <script>
-
   let clics = 0;
   function saludar() {
     clics++;
     document.getElementById("saludo").innerText = "¡Hola Mundo! Clic número " + clics;
   }
-
 </script>
-
 
 </body>
 </html>
