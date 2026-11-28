@@ -8,9 +8,13 @@
     <button onclick="saludar()">Presióname</button>
 
 <script>
-function saludar() {
-  alert("¡Hola! Gracias por visitar mi página, soy Julieth mosquera");
-}
+
+  let clics = 0;
+  function saludar() {
+    clics++;
+    document.getElementById("saludo").innerText = "¡Hola Mundo! Clic número " + clics;
+  }
+
 </script>
 
 
